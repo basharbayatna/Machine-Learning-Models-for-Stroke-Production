@@ -141,3 +141,9 @@ The dataset `stroke.csv` contains 1,137 patient records with 11 features and one
 
 The project demonstrates the importance of preprocessing, handling imbalanced data, and selecting the right metric (recall) when predicting rare but critical events like strokes. Tuned Logistic Regression provides a safer prediction model for stroke alerts, while more complex models like Random Forest may require further optimization to reduce overfitting.
 
+---
+## Contact
+- **Bashar Bayatna**, Mechatronics Engineer | Junior Data Scientist  
+- Email: [Basharbayatna11@gmail.com](mailto:Basharbayatna11@gmail.com)
+
+
