@@ -1,4 +1,9 @@
-# Stroke Prediction Project
+
+<img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/8793dd6c-f2d8-49f1-9e2f-ad74dd69b0d8" />
+
+
+
+# Stroke Prediction 
 
 This project focuses on predicting stroke occurrences using machine learning models. We explore multiple algorithms, perform data preprocessing, handle missing values, tune hyperparameters, and evaluate models with classification metrics.
 
